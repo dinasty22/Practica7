@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario Multipagina</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+  <h1>Formulario Multipagina</h1>
+
+  <!-- Página 1: Datos Personales -->
+  <div class="page active" id="pagina1">
+    <h2>Pagina 1 - Datos Personales</h2>
+    <label>Nombre:</label>
+    <input type="text" id="nombre">
+    <label>Edad:</label>
+    <input type="number" id="edad">
+    <label>Direccion:</label>
+    <input type="text" id="direccion">
+
+    <div class="botones">
+      <button onclick="siguiente(1)">Siguiente </button>
+    </div>
+  </div>
+
+  <!-- Página 2: Familiares -->
+  <div class="page" id="pagina2">
+    <h2>Pagina 2 - Familiares</h2>
+    <label>Nombre:</label>
+    <input type="text" id="fam_nombre">
+    <label>Parentesco:</label>
+    <input type="text" id="fam_parentesco">
+    <label>Edad:</label>
+    <input type="number" id="fam_edad">
+    <button onclick="agregarFamiliar()">Agregar Familiar</button>
+
+    <table id="tablaFamiliares">
+      <tr><th>Nombre</th><th>Parentesco</th><th>Edad</th></tr>
+    </table>
+
+    <div class="botones">
+      <button onclick="anterior(2)"> Anterior</button>
+      <button onclick="siguiente(2)">Siguiente </button>
+    </div>
+  </div>
+
+  <!-- Página 3: Condiciones de Salud -->
+  <div class="page" id="pagina3">
+    <h2>Pagina 3 - Condiciones Pre-Existentes</h2>
+    <label>Enfermedad:</label>
+    <input type="text" id="cond_enfermedad">
+    <label>Tiempo con la enfermedad:</label>
+    <input type="text" id="cond_tiempo">
+    <button onclick="agregarCondicion()">Agregar Condicion</button>
+
+    <table id="tablaCondiciones">
+      <tr><th>Enfermedad</th><th>Tiempo</th></tr>
+    </table>
+
+    <div class="botones">
+      <button onclick="anterior(3)"> Anterior</button>
+      <button onclick="siguiente(3)">Siguiente </button>
+    </div>
+  </div>
+
+  <!-- Página 4: Internamientos -->
+  <div class="page" id="pagina4">
+    <h2>Pagina 4 - Internamientos Realizados</h2>
+    <label>Fecha:</label>
+    <input type="date" id="int_fecha">
+    <label>Centro medico:</label>
+    <input type="text" id="int_centro">
+    <label>Diagnostico:</label>
+    <input type="text" id="int_diagnostico">
+    <button onclick="agregarInternamiento()">Agregar Internamiento</button>
+
+    <table id="tablaInternamientos">
+      <tr>
+        <th>Fecha</th> 
+        <th>Centro Médico</th>
+        <th>Diagnostico</th>
+      </tr>
+    </table>
+
+    <div class="botones">
+      <button onclick="anterior(4)"> Anterior</button>
+      <button onclick="siguiente(4)">Siguiente </button>
+    </div>
+  </div>
+
+  <!-- Página 5: Resumen -->
+  <div class="page" id="pagina5">
+    <h2>Pagina 5 - Resumen de Datos</h2>
+    <pre id="resumen"></pre>
+
+    <div class="botones">
+      <button onclick="anterior(5)"> Anterior</button>
+      <button onclick="grabar()"> Grabar</button>
+      <button onclick="editar()"> Editar</button>
+    </div>
+  </div>
+
+  <script src="Script.js"></script>
+</body>
+</html>
